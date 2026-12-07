@@ -1,5 +1,13 @@
 # Jacked — Release Notes
 
+## Build 285 (v1.5.1 — December 7, 2026)
+
+**Tapping Finish by accident no longer ends your workout for you.**
+
+If you tap Finish with sets still to go, the app now waits for you to choose End now instead of ending the workout on its own after 10 seconds. Deleting a plan has moved off the Plans list, where the trash can was one slip away, to a "Delete plan" button at the bottom of the plan editor. The keyboard, alerts and pickers now stay dark even when your phone is set to Light mode, the subscription screen no longer flashes a wrong price before the real one loads, and VoiceOver can now name and reach buttons it used to skip, like Send, Finish workout and the per-set delete.
+
+---
+
 ## Build 284 (v1.5.0 — November 11, 2026)
 
 **Ten more lifts now have a "How to" video.**
