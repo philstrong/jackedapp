@@ -1,5 +1,13 @@
 # Jacked — Release Notes
 
+## Build 286 (v1.5.1 — December 26, 2026)
+
+**The reps and weight buttons are always there now, even on a lift you've never done.**
+
+The set control used to disappear when the coach asked what weight you were starting at. Now it always shows, filled in from your last set, your history or a safe starting guess, and a lift you've never done says "First time: set your reps and weight, then tap ✓" instead of waiting on the coach. Carries and sled work get their own control with time and weight, starting at 0:30, and the log now shows the weight you carried. The subscription screen can now offer a yearly plan next to monthly, with the saving worked out from the store's real prices. On the free version, the card for the lift you're on now tells you when your coach has a weight change ready for a lift still to come, so you don't have to open the full route to find out.
+
+---
+
 ## Build 285 (v1.5.1 — December 7, 2026)
 
 **Tapping Finish by accident no longer ends your workout for you.**
