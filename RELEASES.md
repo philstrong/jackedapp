@@ -1,5 +1,13 @@
 # Jacked — Release Notes
 
+## Build 287 (v1.5.1 — December 26, 2026)
+
+**The intro tour now shows what you get for free, and labels what's Pro.**
+
+The tour you see on first download used to open on two screens of paid coaching without saying so. It now starts with what every account gets, "Beat last time. Get stronger.", showing last time's numbers and your next step up, and the coach screens carry a PRO tag. Every tour screen now fits on an iPhone SE without anything getting cut off, and when you pick your equipment and days it shows the coverage score of the plan you're starting with. The message box reads "Ask Jack anything…" during a workout too.
+
+---
+
 ## Build 286 (v1.5.1 — December 26, 2026)
 
 **The reps and weight buttons are always there now, even on a lift you've never done.**
