@@ -1,5 +1,13 @@
 # Jacked — Release Notes
 
+## Build 288 (v1.5.1 — December 29, 2026)
+
+**The "rest is over" alert now gets through when your phone is in a Focus.**
+
+If you start a workout on your watch, your phone switches on the Fitness Focus, and that was holding back the alert that tells you your rest is done, on the phone and on the watch. The alert is now marked time-sensitive, so it comes through a Focus. iOS may ask once whether you want to keep letting Jacked send time-sensitive alerts.
+
+---
+
 ## Build 287 (v1.5.1 — December 26, 2026)
 
 **The intro tour now shows what you get for free, and labels what's Pro.**
